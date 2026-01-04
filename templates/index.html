@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Sentiment Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Product Review & Business Analytics</h1>
+
+    <form id="uploadForm" class="card">
+        <input type="file" id="file" required />
+        <button type="submit">Analyze Data</button>
+    </form>
+
+    <div class="card">
+        <h2>Sentiment Distribution</h2>
+        <canvas id="sentimentChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>Business Metrics</h2>
+        <div class="stats">
+            <div class="stat">Revenue ₹<span id="revenue"></span></div>
+            <div class="stat">Profit ₹<span id="profit"></span></div>
+            <div class="stat">ROI <span id="roi"></span>%</div>
+            <div class="stat">Returns <span id="returns"></span></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Sales vs Returns</h2>
+        <canvas id="salesReturnsChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>Profit Trend</h2>
+        <canvas id="profitChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>Review Summary</h2>
+        <p id="overallSummary"></p>
+
+        <h3>What Customers Like</h3>
+        <ul id="likes"></ul>
+
+        <h3>What Customers Dislike</h3>
+        <ul id="dislikes"></ul>
+    </div>
+
+    <div class="card">
+        <h2>Business Recommendations</h2>
+        <ul id="businessInsights"></ul>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
